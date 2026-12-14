@@ -183,7 +183,7 @@
 (function(){
   "use strict";
   var PUBLIC_JWK = {"kty":"RSA","n":"vkHrYL7F4qJHyCHE4OfP-dbL2zSnWXSZLv1VPwwrHvWIqtD2F02gWKib57Ey9_mzfHoeKfZVT7C6oQzm65cIipBWGckBX7r_fpt84cs3yNfty9FabYSCfigEbI-qxyYg0FFQsC_GxZ_CT-ZUdK_dVVryUfANxcJJKIZUcvjxtFp_8kB4wWMqqr5_evxxEkncDcNAH8NiMnqPdG95dUkiBnvE3gvT9S4PbxDGOk9YPmVm2jEs9WUs6yPmcNANrDtN-_M_0azzRprliRy6WZE-zOlZUuCRzgQiQsPFaEz50mkdJDSF-L0hlmPRZYd88sr5NPnZhxIxekCu9rvnEsbk4Q","e":"AQAB"};
-  var ENDPOINT = "https://kvdb.io/VGn7hVwjZJGFjRnJFuatEh/enquiry:";
+  var ENDPOINT = "https://bilz-enquiry-bridge.ibrahimbiliamin02.workers.dev/submit";
 
   var form = document.getElementById("enquiry");
   var hoursEl = document.getElementById("hours");
@@ -341,7 +341,7 @@
 
     encryptPayload(data)
       .then(function(body){
-        return fetch(ENDPOINT + crypto.randomUUID(), {
+        return fetch(ENDPOINT, {
           method: "POST",
           headers: {"Content-Type": "text/plain"},
           body: body
