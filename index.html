@@ -42,6 +42,10 @@
   input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--field);
     border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;font-size:1rem}
   textarea{min-height:96px;resize:vertical;line-height:1.5}
+  input[type=date],input[type=time]{text-align:left;color-scheme:light dark;-webkit-appearance:none;appearance:none}
+  input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left}
+  @media (prefers-color-scheme: dark){ input[type=date],input[type=time]{color-scheme:dark} }
+  .hint{margin:0;font-size:.85rem;color:var(--muted);line-height:1.4}
   input:focus,select:focus,textarea:focus{outline:3px solid rgba(22,179,100,.35);border-color:var(--green)}
   .quote{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
     background:var(--quote-bg);border-radius:14px;padding:16px 18px;margin:20px 0 4px}
@@ -105,11 +109,13 @@
       <div class="grid two" style="margin-top:16px">
         <div class="field">
           <label for="eventDate">Event date</label>
-          <input id="eventDate" name="eventDate" type="date" required />
+          <input id="eventDate" name="eventDate" type="date" required aria-describedby="eventDateHint" />
+          <p class="hint" id="eventDateHint">Tap to pick your event date</p>
         </div>
         <div class="field">
           <label for="startTime">Start time</label>
-          <input id="startTime" name="startTime" type="time" required />
+          <input id="startTime" name="startTime" type="time" required aria-describedby="startTimeHint" />
+          <p class="hint" id="startTimeHint">Tap to pick a start time</p>
         </div>
         <div class="field">
           <label for="hours">How many hours?</label>
