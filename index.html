@@ -61,6 +61,10 @@
   button[type=submit]:disabled{opacity:.6;cursor:wait}
   .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0;pointer-events:none}
   footer{text-align:center;color:var(--muted);font-size:.92rem;line-height:1.6;padding:24px 8px 0}
+  footer .ig{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;
+    color:inherit;font-weight:650;text-decoration:none;border-radius:999px}
+  footer .ig:hover,footer .ig:focus-visible{color:var(--ink);outline:3px solid rgba(22,179,100,.35)}
+  footer .ig svg{width:24px;height:24px;flex:0 0 auto;display:block}
   /* success */
   #success{display:none}
   #success.show{display:block}
@@ -182,7 +186,7 @@
     </section>
   </main>
 
-  <footer>Bilz Entertainments | Toronto &amp; GTA | @bilz_entertainments on Instagram</footer>
+  <footer>Bilz Entertainments | Toronto &amp; GTA | <a class="ig" href="https://www.instagram.com/bilz_entertainments/" target="_blank" rel="noopener" aria-label="Bilz Entertainments on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="ig-grad" x1="0" y1="24" x2="24" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="url(#ig-grad)" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="url(#ig-grad)" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.35" fill="url(#ig-grad)"/></svg><span>@bilz_entertainments on Instagram</span></a></footer>
 </div>
 
 <script>
